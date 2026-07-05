@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDFConvert Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+    <h1>🔄 PDFConvert Pro</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">PDF Tools</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+        <a href="#">Login</a>
+        <a href="#">Sign Up</a>
+    </nav>
+
+</header>
+<section class="hero">
+
+    <h2>Convert PDF Files Easily</h2>
+
+    <p>
+        Convert PDF to Word, JPG, Excel, PPT and much more.
+    </p>
+
+    <input type="file" id="fileInput" hidden>
+
+<div class="button-group">
+
+    <button onclick="document.getElementById('fileInput').click()">
+        📂 Choose File
+    </button>
+
+    <button id="pdfToWordBtn">
+        📄 Convert PDF to Word
+    </button>
+
+    <button id="downloadBtn" style="display:none;">
+        ⬇ Download Word File
+    </button>
+
+</div>
+
+    <div class="upload-box">
+        <h3>Drag & Drop PDF Here</h3>
+        <p id="fileName">No file selected</p>
+    </div>
+
+    <div class="file-info" id="fileInfo">
+
+        <h3>Uploaded File Information</h3>
+
+        <p><strong>File Name:</strong> <span id="infoName">-</span></p>
+
+        <p><strong>File Size:</strong> <span id="infoSize">-</span></p>
+
+        <p><strong>Status:</strong> <span id="infoStatus">Waiting...</span></p>
+
+        <p><strong>Total Pages:</strong> <span id="infoPages">-</span></p>
+
+    </div>
+
+</section>
+
+<section class="tools">
+
+    <h2>Popular PDF Tools</h2>
+
+    <p class="tool-subtitle">
+        Convert, Compress, Merge and Manage PDF Files Online
+    </p>
+
+    <input
+        type="text"
+        id="searchTool"
+        placeholder="🔍 Search PDF Tool..."
+    >
+
+    <div class="tools-grid">
+
+        <div class="tool-card">
+            <h3>📄</h3>
+            <p>PDF to Word</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📝</h3>
+            <p>Word to PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🖼️</h3>
+            <p>PDF to JPG</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📷</h3>
+            <p>JPG to PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📊</h3>
+            <p>PDF to Excel</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📈</h3>
+            <p>Excel to PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📽️</h3>
+            <p>PDF to PPT</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🎞️</h3>
+            <p>PPT to PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🔗</h3>
+            <p>Merge PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>✂️</h3>
+            <p>Split PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🗜️</h3>
+            <p>Compress PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🔒</h3>
+            <p>Protect PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🔓</h3>
+            <p>Unlock PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>💧</h3>
+            <p>Add Watermark</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🗑️</h3>
+            <p>Remove Pages</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🔄</h3>
+            <p>Rotate PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📄</h3>
+            <p>PDF to PNG</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>🖼️</h3>
+            <p>PNG to PDF</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📚</h3>
+            <p>PDF to EPUB</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>📃</h3>
+            <p>PDF to TXT</p>
+        </div>
+        <div class="tool-card">
+    <h3>📄</h3>
+    <p>PDF to Word</p>
+</div>
+
+<div class="tool-card">
+    <h3>📝</h3>
+    <p>Word to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🖼️</h3>
+    <p>PDF to JPG</p>
+</div>
+
+<div class="tool-card">
+    <h3>📷</h3>
+    <p>JPG to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📊</h3>
+    <p>PDF to Excel</p>
+</div>
+
+<div class="tool-card">
+    <h3>📈</h3>
+    <p>Excel to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📽️</h3>
+    <p>PDF to PPT</p>
+</div>
+
+<div class="tool-card">
+    <h3>🎞️</h3>
+    <p>PPT to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📄</h3>
+    <p>PDF to PNG</p>
+</div>
+
+<div class="tool-card">
+    <h3>🖼️</h3>
+    <p>PNG to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🌐</h3>
+    <p>HTML to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📑</h3>
+    <p>PDF to HTML</p>
+</div>
+
+<div class="tool-card">
+    <h3>📚</h3>
+    <p>PDF to EPUB</p>
+</div>
+
+<div class="tool-card">
+    <h3>📃</h3>
+    <p>PDF to TXT</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔗</h3>
+    <p>Merge PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>✂️</h3>
+    <p>Split PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🗜️</h3>
+    <p>Compress PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔒</h3>
+    <p>Protect PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔓</h3>
+    <p>Unlock PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>✍️</h3>
+    <p>Edit PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🖊️</h3>
+    <p>Sign PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>💧</h3>
+    <p>Add Watermark</p>
+</div>
+
+<div class="tool-card">
+    <h3>❌</h3>
+    <p>Remove Watermark</p>
+</div>
+
+<div class="tool-card">
+    <h3>🗑️</h3>
+    <p>Remove Pages</p>
+</div>
+
+<div class="tool-card">
+    <h3>➕</h3>
+    <p>Add Page Numbers</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔄</h3>
+    <p>Rotate PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📋</h3>
+    <p>Extract Pages</p>
+</div>
+
+<div class="tool-card">
+    <h3>📦</h3>
+    <p>Organize PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📸</h3>
+    <p>Scan to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🧾</h3>
+    <p>OCR PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔍</h3>
+    <p>Search PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🌍</h3>
+    <p>Translate PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>📧</h3>
+    <p>Email PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>☁️</h3>
+    <p>Cloud PDF Storage</p>
+</div>
+
+<div class="tool-card">
+    <h3>🛡️</h3>
+    <p>Redact PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🔤</h3>
+    <p>PDF to XML</p>
+</div>
+
+<div class="tool-card">
+    <h3>📑</h3>
+    <p>PDF to CSV</p>
+</div>
+
+<div class="tool-card">
+    <h3>📄</h3>
+    <p>CSV to PDF</p>
+</div>
+
+<div class="tool-card">
+    <h3>🖨️</h3>
+    <p>Print PDF</p>
+</div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>10M+</h2>
+        <p>Files Converted</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>500K+</h2>
+        <p>Happy Users</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>99.9%</h2>
+        <p>Uptime</p>
+    </div>
+
+</section>
+
+<section class="testimonials">
+
+    <h2>What Our Users Say</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Amazing PDF Converter. Very easy to use.</p>
+            <h4>- Ahmed</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Fast and secure. I use it every day.</p>
+            <h4>- Sara</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Best free PDF tool I have used.</p>
+            <h4>- Ali</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Why Choose PDFConvert Pro?</h2>
+
+    <div class="feature-boxes">
+
+        <div class="feature">
+            <h3>⚡ Fast Conversion</h3>
+            <p>Convert your files in seconds.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🔒 Secure Files</h3>
+            <p>Your files are automatically deleted after processing.</p>
+        </div>
+
+        <div class="feature">
+            <h3>💯 High Quality</h3>
+            <p>Maintain original file quality after conversion.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>🔄 PDFConvert Pro</h3>
+
+    <p>Convert, Compress, Merge and Manage PDF Files Easily.</p>
+
+    <p>© 2026 PDFConvert Pro. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

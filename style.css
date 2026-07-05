@@ -1,0 +1,828 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+    line-height:1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    width:100%;
+    background:#2563eb;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+header h1{
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:10px 16px;
+    border-radius:8px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:rgba(255,255,255,.15);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    width:100%;
+    padding:90px 20px;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#eff6ff,#ffffff);
+
+}
+
+.hero h2{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+    color:#1e293b;
+
+}
+
+.hero p{
+
+    font-size:22px;
+
+    color:#64748b;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+/* =========================
+   BUTTON GROUP
+========================= */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.button-group button{
+
+    padding:16px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.button-group button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* Choose Button */
+
+.button-group button:first-child{
+
+    background:#f97316;
+
+}
+
+.button-group button:first-child:hover{
+
+    background:#ea580c;
+
+}
+
+/* Convert Button */
+
+#pdfToWordBtn{
+
+    background:#2563eb;
+
+}
+
+#pdfToWordBtn:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* Download */
+
+#downloadBtn{
+
+    background:#16a34a;
+
+}
+
+#downloadBtn:hover{
+
+    background:#15803d;
+
+}
+
+/* =========================
+   UPLOAD BOX
+========================= */
+
+.upload-box{
+
+    width:90%;
+
+    max-width:850px;
+
+    margin:45px auto;
+
+    padding:60px 30px;
+
+    border:3px dashed #2563eb;
+
+    border-radius:20px;
+
+    background:white;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.upload-box:hover{
+
+    background:#eff6ff;
+
+    transform:scale(1.01);
+
+}
+
+.upload-box h3{
+
+    font-size:30px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.upload-box p{
+
+    font-size:18px;
+
+    color:#64748b;
+
+}
+
+/* =========================
+   FILE INFORMATION
+========================= */
+
+.file-info{
+
+    width:90%;
+
+    max-width:800px;
+
+    margin:35px auto;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    text-align:left;
+
+}
+
+.file-info h3{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#2563eb;
+
+    font-size:28px;
+
+}
+
+.file-info p{
+
+    font-size:18px;
+
+    margin:15px 0;
+
+}
+
+.file-info strong{
+
+    color:#1e293b;
+
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.tools{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+}
+
+.tools h2{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.tool-subtitle{
+
+    color:#64748b;
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+#searchTool{
+
+    width:60%;
+
+    max-width:500px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:2px solid #2563eb;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+#searchTool:focus{
+
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+
+}
+/* =========================
+   TOOLS GRID
+========================= */
+
+.tools-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    max-width:1300px;
+
+    margin:40px auto;
+
+}
+
+.tool-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:35px 20px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    border-top:5px solid #2563eb;
+
+}
+
+.tool-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.tool-card h3{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+.tool-card p{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* Different Colors */
+
+.tool-card:nth-child(1){border-color:#2563EB;}
+.tool-card:nth-child(2){border-color:#16A34A;}
+.tool-card:nth-child(3){border-color:#DC2626;}
+.tool-card:nth-child(4){border-color:#EA580C;}
+.tool-card:nth-child(5){border-color:#9333EA;}
+.tool-card:nth-child(6){border-color:#0891B2;}
+.tool-card:nth-child(7){border-color:#DB2777;}
+.tool-card:nth-child(8){border-color:#059669;}
+.tool-card:nth-child(9){border-color:#EAB308;}
+.tool-card:nth-child(10){border-color:#14B8A6;}
+.tool-card:nth-child(11){border-color:#8B5CF6;}
+.tool-card:nth-child(12){border-color:#22C55E;}
+
+/* =========================
+   STATS
+========================= */
+
+.stats{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+    padding:80px 20px;
+
+    background:white;
+
+}
+
+.stat-box{
+
+    width:220px;
+
+    background:#f8fafc;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.stat-box h2{
+
+    color:#2563eb;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+.stat-box p{
+
+    color:#64748b;
+
+    font-size:18px;
+
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+
+.testimonials{
+
+    background:#f8fafc;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+.testimonials h2{
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+}
+
+.testimonial-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+.testimonial{
+
+    width:320px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.testimonial:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.testimonial h4{
+
+    margin-top:15px;
+
+    color:#2563eb;
+
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+
+    padding:80px 20px;
+
+    text-align:center;
+
+    background:white;
+
+}
+
+.features h2{
+
+    font-size:42px;
+
+    margin-bottom:40px;
+
+}
+
+.feature-boxes{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+.feature{
+
+    width:320px;
+
+    background:#f8fafc;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.feature:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.feature h3{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:#1e293b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+footer h3{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin:8px 0;
+
+    color:#cbd5e1;
+
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e2e8f0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero h2{
+
+    font-size:45px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+#searchTool{
+
+    width:90%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:70px 20px;
+
+}
+
+.hero h2{
+
+    font-size:36px;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.button-group button{
+
+    width:90%;
+
+}
+
+.upload-box{
+
+    padding:40px 20px;
+
+}
+
+.upload-box h3{
+
+    font-size:24px;
+
+}
+
+.file-info{
+
+    padding:20px;
+
+}
+
+.tool-card{
+
+    padding:25px 15px;
+
+}
+
+.stat-box{
+
+    width:90%;
+
+}
+
+.feature{
+
+    width:100%;
+
+}
+
+.testimonial{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+header h1{
+
+    font-size:24px;
+
+}
+
+nav a{
+
+    font-size:14px;
+
+    padding:8px 10px;
+
+}
+
+.hero h2{
+
+    font-size:30px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.tools h2,
+
+.features h2,
+
+.testimonials h2{
+
+    font-size:30px;
+
+}
+
+.tool-card h3{
+
+    font-size:36px;
+
+}
+
+.stat-box h2{
+
+    font-size:35px;
+
+}
+
+}
